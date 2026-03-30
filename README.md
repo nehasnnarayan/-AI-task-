@@ -20,6 +20,3 @@ A polished, fully-functional Task Management App built with Flutter, focusing on
 I utilized Antigravity AI pair programmer for this project. 
 - **Helpful AI Usage**: AI significantly fast-tracked the boilerplate by generating the `Hive` data models, `provider` setup, and the Debounce logic all in a few passes. The most helpful prompts were structuring the `ListView` UI logic for the Blocked State out of the box.
 - **Hallucinations**: There were no major hallucinations, although the initial search highlight logic needed a small tweak to correctly format the split TextSpans when searching for lowercase letters in uppercase titles. This was quickly resolved by adding `toLowerCase` checks.
-
-## Demo Video
-*(Insert Google Drive link here)*
